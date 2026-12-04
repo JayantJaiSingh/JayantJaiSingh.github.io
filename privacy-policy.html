@@ -16,16 +16,17 @@
 <body>
 <main>
 <h1>Patwari Khata – Privacy Policy</h1>
-<p class="dim">Last updated: 27 November 2026</p>
+<p class="dim">Last updated: 4 December 2026</p>
 
-<p>Patwari Khata ("the app") is a personal money tracker for Android. This policy explains what data the app
+<p>Patwari Khata ("the app") is a personal money tracker for Android and iOS. This policy explains what data the app
 handles, what is shared with third parties, and the choices you have.</p>
 
-<h2>1. Your financial data stays with you</h2>
+<h2>1. Your personal financial data stays with you</h2>
 <ul>
-  <li>Transactions, categories, budgets, goals, bills and other entries you make are stored <b>only on your phone</b>.</li>
-  <li>We do not run any server, and we never receive, sell or share your financial data.</li>
-  <li>Your financial data is <b>never shared with advertisers</b> and is not used to choose ads.</li>
+  <li>Transactions, categories, budgets, goals, bills and other entries in your personal tracker are stored <b>only on your phone</b>
+      (and in your own Google Drive if you turn on sync, see section 2).</li>
+  <li>We never receive, sell or share your personal financial data.</li>
+  <li>No financial data, personal or shared, is <b>ever shared with advertisers</b> or used to choose ads.</li>
 </ul>
 
 <h2>2. Optional Google Drive sync</h2>
@@ -33,7 +34,23 @@ handles, what is shared with third parties, and the choices you have.</p>
 hidden <i>app data folder</i> of <b>your own</b> Google Drive. Only this app can read that folder; we cannot.
 You can turn sync off at any time and remove the app's access from your Google Account settings.</p>
 
-<h2>3. Advertising (Google AdMob)</h2>
+<h2>3. Optional Shared expenses</h2>
+<p>Shared expenses (splitting bills with friends and groups) only works with an online account, so it is off until you sign in to it
+with Google or with an email and password. If you do, the following is stored in Google Firebase (Firebase Authentication and Cloud Firestore,
+run by Google, data stored in Mumbai, India):</p>
+<ul>
+  <li><b>Account:</b> your email address, name and a Firebase user ID.</li>
+  <li><b>Profile:</b> the avatar, colour and default currency you pick, and, only if you add them, your UPI ID, PayPal.me or Venmo username so friends can pay you.</li>
+  <li><b>Shared data:</b> your friend connections, groups, the shared expenses and payments you or others add (description, amount, date, category, notes, who paid and who owes),
+      comments, edit history and an activity feed.</li>
+</ul>
+<p>Shared data is visible only to the people in that group or friendship. Your profile (name, avatar and payment handles) is visible to people you share
+a group or friendship with. People you add to a group by name, who are not on the app, are stored only as that name. Exchange rates are downloaded from open.er-api.com;
+no personal data is sent. We do not use shared data for anything except running the feature.</p>
+<p>Delete your account in the app (Shared expenses → Account → Delete account) or as described on the
+<a href="https://jayantjaisingh.github.io/delete-account.html">account deletion page</a>.</p>
+
+<h2>4. Advertising (Google AdMob)</h2>
 <p>The free app shows banner ads served by Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may
 collect and process:</p>
 <ul>
@@ -48,25 +65,27 @@ and <a href="https://policies.google.com/technologies/partner-sites">How Google 
 before personalised ads are shown, and can change that choice later in <i>Settings → Ad privacy choices</i>. Anyone can
 reset or delete their Advertising ID, or opt out of ads personalisation, in Android <i>Settings → Privacy → Ads</i>.</p>
 
-<h2>4. Permissions</h2>
+<h2>5. Permissions</h2>
 <ul>
   <li><b>Notifications</b> – to remind you about bills, budgets and goals.</li>
   <li><b>Alarms / run at start-up</b> – to schedule those reminders on time.</li>
-  <li><b>Internet</b> – for Google Drive sync and for ads.</li>
+  <li><b>Internet</b> – for Google Drive sync, Shared expenses and ads.</li>
 </ul>
 <p>The Play Store version does not read your SMS messages.</p>
 
-<h2>5. Data retention and deletion</h2>
-<p>Everything is deleted when you uninstall the app or use <i>Settings → Erase all data</i>. Your Drive backup can be
+<h2>6. Data retention and deletion</h2>
+<p>Personal data is deleted when you uninstall the app or use <i>Settings → Erase all data</i>. Your Drive backup can be
 deleted from Google Drive (Settings → Manage apps) or by disconnecting the app from your Google Account.</p>
+<p>Shared expenses data is kept until you delete your account. When you do, your profile, friend connections and sign-in are deleted;
+expenses in groups shared with other people are kept (with your name marked as deleted) so their balances stay correct, unless you ask us by email to remove them.</p>
 
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>The app is not directed to children under 13 and does not knowingly collect data from them.</p>
 
-<h2>7. Changes</h2>
+<h2>8. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
 
-<h2>8. Contact</h2>
+<h2>9. Contact</h2>
 <p>Questions or requests: <a href="mailto:jayant.singhtheking@gmail.com">jayant.singhtheking@gmail.com</a></p>
 </main>
 </body>
